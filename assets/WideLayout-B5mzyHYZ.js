@@ -1,0 +1,1 @@
+import{Et as e,Ft as t,It as n,Lt as r,Wt as i,_t as a,bt as o,nn as s,on as c,t as l,wt as u}from"./app-CGWbI3yn.js";var d=u({__name:`WideLayout`,setup(c){return(c,u)=>(t(),a(l,{class:`wide-layout`},o({_:2},[n(c.$slots,(t,n)=>({name:n,fn:i(t=>[r(c.$slots,n,s(e(t||{})))])}))]),1024))}}),f=c({default:()=>p}),p=d;export{f as n,p as t};
